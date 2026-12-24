@@ -1,0 +1,6 @@
+{
+  "name": "Sanskar Cyber Cafe — CSC Management System",
+  "description": "Complete Common Service Center management system for Sanskar Cyber Cafe, Murwas, Madhya Pradesh. Manage customers, Aadhaar-masked profiles, services, transactions, daily income, expenses, and printable receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
